@@ -1,3 +1,16 @@
+# Archived repository
+
+**This repository is no longer maintained.**
+
+Active development, updates, issue reporting and container builds
+have moved to the BradburyPopGenLab repository:
+
+https://github.com/BradburyPopGenLab/mapping_snakemake
+
+This repository is retained for historical purposes only.
+
+
+
 # run Snakemake to map reads and get a VCF 
 A Snakemake workflow for mapping sequencing reads to a reference genome
 and generating a Variant Call Format (VCF) file.
